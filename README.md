@@ -166,19 +166,20 @@ Implemented an end-to-end three-tier microservices DevSecOps project, integratin
 
 ---
 
-## 8. Node.js To-Do – CI/CD DevOps Project
+## 8. ShopSphere – GitHub Actions + Argo CD DevSecOps Project
 
-**Technologies:** Jenkins, Docker, Kubernetes, Kind, Helm, Argo CD, Prometheus, Grafana.
+**Technologies:** GitHub Actions, Docker, Kubernetes (Kind), Helm, Argo CD, Trivy, PostgreSQL.
 
-- Implemented Jenkins CI/CD pipeline automation.
-- Integrated GitHub webhook-based build triggers.
-- Containerized the application using Docker.
-- Deployed application workloads on Kubernetes.
-- Worked with Helm-based application deployment.
-- Implemented GitOps deployment practices using Argo CD.
-- Configured Prometheus and Grafana for monitoring.
+- Automated CI/CD pipelines using GitHub Actions.
+- Built and pushed Docker images to Docker Hub.
+- Integrated Trivy for vulnerability scanning.
+- Deployed microservices on Kubernetes using Kind.
+- Managed deployments using Helm charts.
+- Implemented GitOps continuous delivery using Argo CD.
+- Configured automated synchronization between GitHub and Kubernetes.
+- Deployed frontend, backend microservices, and PostgreSQL.
 
-🔗 **Repository:** [Node.js To-Do CI/CD DevOps Project](https://github.com/Irfan-devops1/Node-to-do-CICD-DevOps-Project)
+🔗 **Repository:** [ShopSphere – GitHub Actions + Argo CD DevSecOps Project](https://github.com/Irfan-devops1/Microservices-Three-Tier-ShopSphere-GitHubActions-DevSecOps-Project)
 
 ---
 
